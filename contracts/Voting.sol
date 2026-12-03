@@ -34,4 +34,9 @@ contract Voting {
             votes[candidateNames[i]] = 0;
         }
     }
+
+    /// @notice 已登记候选人数量（测试/前端用；也说明 reset 只清票数、不清名单）
+    function candidateCount() external view returns (uint256) {
+        return candidateNames.length;
+    }
 }
